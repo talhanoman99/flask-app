@@ -1,0 +1,12 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+Flask-SQLAlchemy==3.0.5
+Flask-JWT-Extended==4.5.2
+Flask-Mail==0.9.1
+python-dotenv==1.2.1
+gunicorn==21.2.0
+Flask-Migrate==4.0.5
+celery==5.3.4
+redis==5.0.1
+psycopg2-binary==2.9.9
+twilio==8.11.0
